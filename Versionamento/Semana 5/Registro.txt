@@ -1,0 +1,36 @@
+	
+Boa tarde professor João! Aqui está a atividade solicitada:
+
+ 
+
+Natan Oliveira 
+
+José Iarley
+
+Nycollas Galdino
+
+Bryan Samuel
+
+Douglas dos Santos
+
+ 
+
+Olá, rafa Notei o problema aqui também. Vamos resolver isso e garantir que o menu volte ao ar. Segue um guia rápido de como podemos investigar e corrigir:
+
+como localizar o commit suspeito:
+
+Para listar as últimas alterações e identificar quem mexeu no que não devia, rode no terminal:
+
+git log --oneline -n 10
+
+(Isso mostra os últimos 10 commits de forma resumida. Se quiser ver o que mudou em um commit específico, use git show <ID_DO_COMMIT>).
+
+Para não restarem dúvidas na hora de subir a correção:
+
+Git Add (O Carrinho): Imagine que você está em um e-commerce. O git add é o botão "adicionar ao carrinho". Você escolhe quais arquivos (mudanças) quer levar, mas ainda pode desistir ou adicionar mais.
+Git Commit (O Checkout): É a finalização da compra. Você confirma que aquelas mudanças no "carrinho" agora fazem parte da história oficial do projeto.
+passos para a correção:
+Identifique a linha de código removida ou alterada indevidamente.
+Corrija o código no seu editor.
+Prepare o arquivo: git add src/components/Menu.js
+Grave a alteração: git commit -m "fix: restore home menu visibility lost during merge"

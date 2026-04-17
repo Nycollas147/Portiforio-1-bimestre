@@ -1,0 +1,12 @@
+	
+Boa Tarde Professor João Aqui Está Atividade Solicitada: 
+
+1) Privado pode ser melhor , por conta que não terá copias no seu projeto mas terá problema de segurança é Importante ter Consciência dos risco é monitorar
+
+2) O Risco de deixa público por que poderá aparecer pode copiar pode deixar exposto para comunidade  manter atualizações constante. 
+
+O Privado ter problema com segurança terá todas chaves é outros serviços 
+
+3) Caminho fácil via GitHub mudar configurações do arquivo caminho complexo segurança camada.
+
+4) Podemos ter problemas usar gestão de senhas ter backups tomar cuidado com segurança colocar privilegio é blindagem na segurança.

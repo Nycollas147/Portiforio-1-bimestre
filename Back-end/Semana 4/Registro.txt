@@ -1,0 +1,13 @@
+	
+Boa Tarde professor João aqui está sua atividade solicitada: 
+
+Opção 1: Técnica (Foco no fluxo)
+Autentique via API Key no back-end, faça requisições GET enviando a localização e receba os dados em JSON. Por fim, trate essas informações e exiba-as no app com elementos visuais intuitivos.
+ 
+Opção 2: Executiva (Foco no resultado)
+A integração consiste em conectar o app ao serviço meteorológico de forma segura, extrair dados de clima via coordenadas e transformá-los em uma interface visual clara (gráficos e ícones) para o usuário.
+ 
+Opção 3: Em tópicos (Máxima síntese)
+Acesso: Autenticação segura via API Key.
+Busca: Requisição GET (JSON) por cidade ou lat/long.
+Entrega: Exibição visual (ícones/gráficos) dos dados tratados.

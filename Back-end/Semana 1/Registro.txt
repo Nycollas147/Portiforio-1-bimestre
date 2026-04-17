@@ -1,0 +1,22 @@
+Boa tarde professor João Aqui esta Atividade do Registro: 
+ 
+Assunto: Definição técnica sobre implementação de recomendações e validações
+ 
+Prezada equipe,
+ 
+Com base nos requisitos do projeto de e-commerce, apresento a distribuição das tarefas entre as camadas da aplicação:
+ 
+1) Recomendação de Produtos: Back-end
+Esta funcionalidade será processada no servidor. O sistema precisa acessar o histórico integral de transações e o comportamento de outros usuários armazenados no banco de dados, informações que não devem ser expostas ao cliente por questões de segurança. Além disso, o processamento de algoritmos de recomendação exige recursos que comprometeriam o desempenho do navegador se executados no front-end.
+
+1) Validação de Formulário de Pagamento: Front-end
+
+A lógica de validação de campos será implementada no lado do cliente. O objetivo principal é fornecer resposta imediata ao usuário, identificando erros de digitação antes do envio dos dados. Isso evita o tráfego desnecessário de informações incompletas para o servidor e melhora a fluidez da experiência de compra.
+
+Em resumo, o back-end ficará responsável pela inteligência de dados e segurança, enquanto o front-end garantirá a integridade dos dados de entrada e a agilidade da interface.
+ 
+Atenciosamente,
+ 
+Nycollas Galdino Querino
+
+Equipe de Desenvolvimento

@@ -1,0 +1,12 @@
+	
+Boa noite professor João aqui está atividade solicitada: 
+
+Criando um script Python para consumir uma API
+
+A atividade apresenta o uso do Python no back-end, destacando sua simplicidade, versatilidade e uso de frameworks como Django e Flask. Também aborda a configuração do ambiente, incluindo instalação do Python, uso do pip e criação de ambiente virtual.
+
+São introduzidos conceitos básicos como manipulação de dados e requisições HTTP com a biblioteca requests.
+
+Na parte prática, o aluno deve criar um script que peça o nome de uma cidade, faça uma requisição a uma API de clima e mostre a previsão do tempo de forma organizada.
+
+O objetivo é aprender, de forma simples, como consumir uma API usando Python.

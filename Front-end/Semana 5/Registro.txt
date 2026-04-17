@@ -1,0 +1,34 @@
+Boa noite professor João aqui está atividade solicitada: 
+
+const { MongoClient } = require('mongodb');
+const url = 'mongodb://localhost:27017';
+const client = new MongoClient(url);
+
+async function main() {
+    await client.connect();
+    const db = client.db('meuBlog');
+    const posts = db.collection('posts');
+
+    // 1. Inserir um post (conforme seu exemplo)
+    await posts.insertOne({
+        user: "natan_oliveira",
+        content: "Aprendendo MongoDB com Express!",
+        timestamp: new Date(),
+        likes: 10,
+        comments: []
+    });
+
+    // 2. Buscar posts do Natan
+    const meusPosts = await posts.find({ user: "natan_oliveira" }).toArray();
+    console.log(meusPosts);
+
+    // 3. Somar total de likes (Agregação)
+    const aggregate = await posts.aggregate([
+        { $match: { user: "natan_oliveira" } },
+        { $group: { _id: "$user", totalLikes: { $sum: "$likes" } } }
+    ]).toArray();
+    
+    console.log("Total de Likes:", aggregate);
+}
+
+main().catch(console.error);

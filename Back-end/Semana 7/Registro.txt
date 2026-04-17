@@ -1,0 +1,68 @@
+
+Boa tarde professor João aqui está atividade solicitada:1. Diferença entre autenticação e autorização
+
+A autenticação é o processo de verificar se o usuário é realmente quem ele diz ser. Isso normalmente acontece no momento do login, quando o usuário informa seu nome de usuário e senha. Se os dados estiverem corretos, o sistema reconhece a identidade do usuário.
+
+A autorização, por outro lado, acontece depois da autenticação. Ela serve para verificar o que aquele usuário pode ou não fazer dentro do sistema. Ou seja, mesmo estando autenticado, o usuário só poderá acessar recursos que estejam permitidos para o seu tipo de perfil.
+
+2. Por que o uso de tokens JWT é popular
+
+Os tokens JWT são bastante utilizados porque permitem que a autenticação seja feita de forma simples e segura, sem a necessidade de armazenar sessões no servidor. Algumas vantagens:
+
+O token contém informações do usuário, como ID e papel (role).
+
+Pode ser validado rapidamente pelo servidor.
+
+Funciona bem em APIs e sistemas distribuídos.
+
+Reduz a necessidade de consultas constantes ao banco de dados.
+
+Pode ter tempo de expiração, aumentando a segurança.
+
+3. Como garantir que apenas administradores acessem rotas específicas
+
+Para garantir que apenas usuários com o papel de admin tenham acesso a determinadas rotas, é necessário utilizar um middleware de autorização.
+
+Primeiro, o token JWT deve conter a informação do papel do usuário (por exemplo: "admin" ou "user"). Depois, ao acessar uma rota protegida, o sistema:
+
+Verifica se o usuário está autenticado (middleware de autenticação).
+
+Verifica o papel do usuário (middleware de autorização).
+
+No código, isso é feito com uma função que compara o papel do usuário com o papel exigido pela rota. Se não for igual, o acesso é negado com erro 403.
+
+Exemplo:
+
+JavaScript
+
+function authorizeRole(role) {
+
+    return (req, res, next) => {
+
+        if (req.user.role !== role) {
+
+            return res.sendStatus(403);
+
+        }
+
+        next();
+
+    };
+
+}
+
+E na rota:
+
+JavaScript
+
+app.post('/admin/users', authenticateToken, authorizeRole('admin'), (req, res) => {
+
+    res.send('Usuário criado com sucesso.');
+
+});
+
+Assim, somente usuários com o papel de admin conseguem acessar essa rota.
+
+Conclusão
+
+A autenticação garante a identidade do usuário, enquanto a autorização controla o acesso aos recursos. O uso de JWT facilita esse processo, tornando o sistema mais eficiente e seguro. Com o uso de middlewares, é possível proteger rotas e garantir que apenas usuários autorizados executem determinadas ações.

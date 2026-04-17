@@ -1,0 +1,40 @@
+Boa Tarde professor João aqui está solicitada: 
+
+Banco de Dados Não Relacional com MongoDB
+A atividade tem como objetivo desenvolver uma aplicação simples utilizando MongoDB para armazenar e consultar dados de redes sociais, como postagens, comentários e curtidas.
+
+Objetivo
+Aprender a:
+
+Criar banco de dados e coleção;
+Inserir documentos;
+Realizar consultas básicas;
+Atualizar dados;
+Utilizar agregações.
+Configuração
+Instalar o MongoDB ou usar o MongoDB Atlas;
+Criar o banco socialMediaDB e a coleção posts.
+Estrutura dos dados
+Cada documento representa uma postagem e contém:
+
+usuário (user);
+conteúdo (content);
+data/hora (timestamp);
+comentários (comments), que são subdocumentos em formato de lista;
+número de curtidas (likes).
+O MongoDB permite armazenar dados sem estrutura fixa, com campos flexíveis.
+
+Consultas
+Permite:
+
+Buscar postagens por usuário;
+Buscar por palavras no conteúdo;
+Contar postagens em um período específico.
+Atualização
+Inserir novos comentários usando $push;
+Alterar documentos sem reescrever tudo.
+Agregação
+Usar aggregate() para análises;
+Exemplo: somar o total de curtidas de um usuário.
+Conclusão
+O MongoDB é adequado para aplicações com grande volume de dados e estrutura variável, como redes sociais, devido à sua flexibilidade e escalabilidade.

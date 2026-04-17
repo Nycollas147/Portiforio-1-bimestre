@@ -1,0 +1,40 @@
+	
+Boa noite professor João aqui está atividade solicitada:
+
+Minha funcionalidade: catálogo de produtos
+
+Pergunta 1:
+
+Usar branches evita bagunça no projeto.
+
+Sem branches podem acontecer:
+
+Conflitos de código (duas pessoas alterando a mesma parte).
+
+Bugs no sistema principal (main fica instável).
+
+Dificuldade de organizar mudanças.
+
+Com branches: cada um trabalha separado, testa antes e depois junta no main com mais segurança.
+
+Pergunta 2:
+
+git branch nome: só cria o branch.
+
+git checkout -b nome: cria e já muda para ele.
+
+Uso:
+
+git branch: quando só quer criar.
+
+checkout -b: quando já vai começar a trabalhar nele.
+
+Pergunta 3:
+
+Exemplo: trabalho escolar em grupo.
+
+Cada pessoa faz sua parte separada (como um branch).
+
+Depois juntam tudo no trabalho final.
+
+Isso evita confusão e facilita organização.

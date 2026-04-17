@@ -1,0 +1,20 @@
+Boa Tarde Professor João Aqui Está Meu Registro: 
+
+Relatório: Mudança de Editor para o Visual Studio Code
+ 
+Este texto explica por que a empresa deve parar de usar blocos de notas e passar a utilizar o VS Code na criação de sites.
+ 
+Formatação e visualização
+Editores comuns mostram o texto todo igual. No VS Code, cada parte do código tem uma cor própria. Isso faz com que a leitura fique clara e ajuda a entender a montagem do site rapidamente.
+ 
+Autocompletar
+Nos editores antigos, é preciso escrever tudo do zero. No VS Code, ele adivinha o que você quer colocar e completa as palavras para você. Isso poupa tempo e evita que o código seja escrito de forma errada.
+ 
+Verificação de erros
+No editor básico, se algo estiver errado, você demora para notar. O VS Code mostra um aviso visual assim que você comete um equívoco. Isso permite arrumar o problema no exato momento em que ele acontece.
+ 
+Organização
+O VS Code mostra todos os arquivos e pastas do projeto em um painel lateral. É muito fácil trocar de uma página para outra e manter os documentos arrumados, sem se perder no meio de tantos arquivos.
+ 
+Integração com outras ferramentas
+Diferente dos editores simples, o VS Code aceita novos recursos que facilitam o dia a dia. Dá para ver o site funcionando enquanto você mexe nele e guardar o progresso do trabalho de forma segura, tudo dentro do mesmo software.
